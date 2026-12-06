@@ -829,7 +829,7 @@
     },
     "2026-12-06": {
       "date": "2026-12-06",
-      "summary": "Stagwell AI: mobile UX audit. InfluencerMarketing.Ai: website polish.",
+      "summary": "Stagwell AI: mobile UX audit and hero update. InfluencerMarketing.Ai: website polish.",
       "projects": [
         {
           "name": "Stagwell AI",
@@ -838,6 +838,12 @@
               "title": "UX audit",
               "items": [
                 "UX audit of the mobile site"
+              ]
+            },
+            {
+              "title": "Website",
+              "items": [
+                "Hero update on the website"
               ]
             }
           ]
@@ -887,7 +893,7 @@
     },
     "2026-12-06": {
       "subject": "Weekly summary · Dec 6 – Dec 12, 2026",
-      "body": "Hi,\n\nHere's a summary of what I worked on this week:\n\nStagwell AI\n• UX audit of the mobile site\n\nInfluencerMarketing.Ai\n• Polish and adjustments on the website\n\nThanks,\nJulian"
+      "body": "Hi,\n\nHere's a summary of what I worked on this week:\n\nStagwell AI\n• UX audit of the mobile site\n• Hero update on the website\n\nInfluencerMarketing.Ai\n• Polish and adjustments on the website\n\nThanks,\nJulian"
     }
   }
 }
